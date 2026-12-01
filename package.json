@@ -1,0 +1,38 @@
+{
+  "name": "bugfix-delivery-skill",
+  "displayName": "Bugfix Delivery Skill for TRAE",
+  "description": "一键为 TRAE 安装 bugfix-delivery 自动化 Bug 修复与交付技能。",
+  "version": "1.0.0",
+  "publisher": "zzy0411yzz",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/你的用户名/bugfix-delivery-ext"
+  },
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "bugfixDelivery.installSkill",
+        "title": "Bugfix Delivery: 重新安装/更新 TRAE Skill"
+      }
+    ]
+  },
+  "scripts": {
+    "compile": "tsc -p ./"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/vscode": "^1.85.0",
+    "typescript": "^7.0.2"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "remind": {
+    "inProgress": "In Progress",
+    "underDeployment": "Under Deployment",
+    "commentTemplate": "根因：{rootCause}\n解决方案：{solution}\n影响范围：{impactScope}"
+  },
+  "git": {
+    "pushAfterCommit": false,
+    "stageScope": "salesorder_front/",
+    "stagePolicy": "bug-related",
+    "typeMap": {
+      "feature_BUG_": "fix",
+      "feature_BR_": "ask",
+      "feature_PERF_": "perf",
+      "hotfix_": "fix"
+    }
+  }
+}
